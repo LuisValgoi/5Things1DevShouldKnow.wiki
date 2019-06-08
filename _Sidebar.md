@@ -1,4 +1,4 @@
-< [Home](https://github.com/LuisValgoi/fivethingsyoushouldknow/wiki)
+< [Home](https://github.com/LuisValgoi/5Things1DevShouldKnow/wiki)
 ---
 ### [Data Structure](Data-Structure)
   - [Abstract Data Types](Data-Structure#what-is-abstract-data-types)
