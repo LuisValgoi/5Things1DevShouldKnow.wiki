@@ -6,11 +6,11 @@
   - [Data Structure Examples](Data-Structure#data-structure-examples)
 ---
 ### [Development Concepts]()
-  - Object-oriented programming
-  - General
-  - Graphic
-  - Security
-  - I18n & L10n
+  - [Object-oriented programming](Development-Concepts#object-oriented-programming)
+  - [General](Development-Concepts#general)
+  - [Graphic](Development-Concepts#graphic)
+  - [Security](Development-Concepts#security)
+  - [I18n & L10n](Development-Concepts#internationalization-i18n--localization-l10n)
 ---
 ### [Design & Development Principles]()
   - DRY
