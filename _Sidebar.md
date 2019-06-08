@@ -27,14 +27,14 @@
   - [GoF Patterns Structural](Architecture-Patterns#gof-patterns---structural)
   - [GoF Patterns Behavior](Architecture-Patterns#gof-patterns---behavioral)
 ---
-### [Refactoring]()
-  - What ?
-    - Bloaters
-    - Object-Orientation Abusers
-    - Dispensables
-  - How ? 
-    - Composing methods
-    - Moving Features between Objects
-    - Organizing Data
-    - Simplifying Conditional Expressions
-    - Simplifying Method Calls
+### [Refactoring](Refactoring)
+  - [What?](Refactoring#what-should-i-refactor-it)
+    - [Bloaters](Refactoring#bloaters)
+    - [Object-Orientation Abusers](Refactoring#object-orientation-abusers)
+    - [Dispensables](Refactoring#dispensables)
+  - [How?](Refactoring#how-should-i-refactor-it)
+    - [Composing methods](Refactoring#composing-methods-link)
+    - [Moving Features between Objects](Refactoring#moving-features-between-objects-link)
+    - [Organizing Data](Refactoring#organizing-data-link)
+    - [Simplifying Conditional Expressions](Refactoring#simplifying-conditional-expressions-link)
+    - [Simplifying Method Calls](Refactoring#simplifying-method-calls-link)
