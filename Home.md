@@ -1,1 +1,5 @@
-Welcome to the fivethingsyoushouldknow wiki!
+Welcome to the `fivethingsyoushouldknow` repo's wiki.
+
+Here, you will be able to find the most frequently commented topics between juniors developers.
+
+The main reason for this to exists is to spread the knowledge in here to future developers.
