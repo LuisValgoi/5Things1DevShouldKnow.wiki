@@ -13,12 +13,12 @@
   - [I18n & L10n](Development-Concepts#internationalization-i18n--localization-l10n)
 ---
 ### [Design & Development Principles]()
-  - DRY
-  - KISS
-  - YAGNI
-  - GRASP
-  - S.O.L.I.D
-  - Clean Code
+  - [DRY](Design-&-Development-Principles#dry-dont-repeat-yourself)
+  - [KISS](Design-&-Development-Principles#kiss-keep-it-simple-stupid)
+  - [YAGNI](Design-&-Development-Principles#yagni-you-arent-gonna-need-it)
+  - [GRASP](Design-&-Development-Principles#grasp)
+  - [S.O.L.I.D](Design-&-Development-Principles#solid)
+  - [Clean Code](Design-&-Development-Principles#clean-code)
 ---
 ### [Design & Architecture Patterns]()
   - What is
