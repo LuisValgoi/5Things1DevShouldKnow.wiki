@@ -7,8 +7,8 @@ The main reason for this to exists is to spread the knowledge in here to future 
 
 # Summary
 All the knowledge contained in here, is disposed on these main topics: 
-1. [Data Structure](Data-Structure)
-2. [Development Concepts](Development-Concepts)
-3. [Design & Development Principles]()
-4. [Design & Architecture Patterns]()
-5. [Refactoring]()
+-. [Data Structure](Data-Structure)
+-. [Development Concepts](Development-Concepts)
+-. [Design & Development Principles]()
+-. [Design & Architecture Patterns]()
+-. [Refactoring]()
