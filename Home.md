@@ -9,4 +9,4 @@ All the knowledge contained in here, is disposed on these main topics:
 - [Development Concepts](Development-Concepts)
 - [Development Principles](Development-Principles)
 - [Architecture Patterns](Architecture-Patterns)
-- [Refactoring]()
+- [Refactoring](Refactoring)
