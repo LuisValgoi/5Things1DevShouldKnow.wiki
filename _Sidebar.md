@@ -29,12 +29,12 @@
 ---
 ### [Refactoring]()
 1. What ?
-  1. Bloaters
-  1. Object-Orientation Abusers
-  1. Dispensables
+  1.1. Bloaters
+  1.1. Object-Orientation Abusers
+  1.1. Dispensables
 1. How ? 
-  1. Composing methods
-  1. Moving Features between Objects
-  1. Organizing Data
-  1. Simplifying Conditional Expressions
-  1. Simplifying Method Calls
+  1.1. Composing methods
+  1.1. Moving Features between Objects
+  1.1. Organizing Data
+  1.1. Simplifying Conditional Expressions
+  1.1. Simplifying Method Calls
