@@ -1,9 +1,9 @@
 < [Home]()
 ---
-### [Data Structure]()
+### [Data Structure](Data-Structure)
   - [Abstract Data Types](Data-Structure#what-is-abstract-data-types)
-  - General Concepts
-  - Data Structure Examples
+  - [General Concepts](Data-Structure#what-is-data-structures)
+  - [Data Structure Examples](Data-Structure#data-structure-examples)
 ---
 ### [Development Concepts]()
   - Object-oriented programming
