@@ -12,7 +12,7 @@
   - [Security](Development-Concepts#security)
   - [I18n & L10n](Development-Concepts#internationalization-i18n--localization-l10n)
 ---
-### [Design & Development Principles](Development-Principles)
+### [Development Principles](Development-Principles)
   - [DRY](Development-Principles#dry-dont-repeat-yourself)
   - [KISS](Development-Principles#kiss-keep-it-simple-stupid)
   - [YAGNI](Development-Principles#yagni-you-arent-gonna-need-it)
