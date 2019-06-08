@@ -13,6 +13,6 @@ And the objective behind this is to spread its knowledge for a future developer 
 All the knowledge contained in here, is disposed on these main topics: 
 - [Data Structure](Data-Structure)
 - [Development Concepts](Development-Concepts)
-- [Development Principles]()
-- [Architecture Patterns]()
+- [Development Principles](Development-Principles)
+- [Architecture Patterns](Architecture-Patterns)
 - [Refactoring]()
