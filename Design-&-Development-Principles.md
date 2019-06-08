@@ -38,25 +38,25 @@
 
 
 # S.O.L.I.D
-_**- "S" (Single Responsibility Principle)**_
+### **"S" (Single Responsibility Principle)**
 * "A class should have one, and only one, reason to change".
 * Build a separate class for each type of thing (Validation, Post methods, Get methods).
 
-_**- "O" (Open Closed Principle)**_
+### **"O" (Open Closed Principle)**
 * "Objects or entities should be open for extension, but closed for modification".
 * I've got a SAQUE method in CONTA class.
 * I have CONTAPOUPANCA inheriting CONTA with an override method called SAQUE with your specific implementation.
 
-_**- "L" (Liskov Substitution Principle)**_
+### **"L" (Liskov Substitution Principle)**
 * Every subclass/derived class should be substitutable for their base/parent class.
 * This principles says that we cannot just say the: A SQUARE IS RECTANGLE.
 * We gotta care about the behaviors.
 
-_**- "I" (Interface Seggregation Principle)**_
+### **"I" (Interface Seggregation Principle)**
 * The class "X" must not be forced to depend on methods which it will not use it.
 * Some specifics interfaces are better than one generic interface.
 
-_**- "D" (Dependecy Injection Principle)**_
+### **"D" (Dependecy Injection Principle)**
 * High-level modules, should not depend on low-level modules. Both should depend on abstractions.
 * Abstractions should not depend on details.
 * Details should depend on abstraction.
@@ -66,7 +66,7 @@ _**- "D" (Dependecy Injection Principle)**_
 
 # Clean Code
 
-_**- Meaningful Names**_
+### **Meaningful Names**
 * Names must reflect what a variable, field, property stands for. Names have to be precise.
 * Choose names that reflect the level of abstraction of the class or method you are working in.
 * Use long names for long scopes.
@@ -76,7 +76,7 @@ _**- Meaningful Names**_
   * Pascal Case: "abcDefg", "myVariable"
 * [Reference](http://www.itiseezee.com/?p=83)
 
-_**- Summary**_
+### **Summary**
 * Summary might look unncessary, but is trully important to a good code writing.
 * Its purpose is to describe what a method / prop / enum... does.
 * It is very important to create a documentation pattern.
@@ -88,7 +88,7 @@ _**- Summary**_
   * Remarks: Observation that might be useful for others developers.
 * [Reference](http://www.planetgeek.ch/wp-content/uploads/2011/02/Clean-Code-Cheat-Sheet-V1.3.pdf)
 
-_**- Syntatic Sugar**_
+### **Syntatic Sugar**
 * Is a simple way to write code.
 * Nullable Assignament: int Anos? { get; set; }
   * With this expression, you are saying that te Anos prop is a Nullable Type.
