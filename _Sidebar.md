@@ -20,12 +20,12 @@
   - [S.O.L.I.D](Development-Principles#solid)
   - [Clean Code](Development-Principles#clean-code)
 ---
-### [Architecture Patterns]()
-  - What is
-  - Dependency Injection
-  - GoF Patterns Structural
-  - GoF Patterns Creational
-  - GoF Patterns Behavior
+### [Architecture Patterns](Architecture-Patterns)
+  - [What is](Architecture-Patterns#what-is-a-design-pattern)
+  - [Dependency Injection](Architecture-Patterns#dependency)
+  - [GoF Patterns Creational](Architecture-Patterns#gof-patterns---creational)
+  - [GoF Patterns Structural](Architecture-Patterns#gof-patterns---structural)
+  - [GoF Patterns Behavior](Architecture-Patterns#gof-patterns---behavioral)
 ---
 ### [Refactoring]()
   - What ?
