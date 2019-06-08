@@ -30,7 +30,7 @@
 ### [Refactoring](Refactoring)
   - [What?](Refactoring#what-should-i-refactor-it)
     - [Bloaters](Refactoring#bloaters)
-    - [Object-Orientation Abusers](Refactoring#object-orientation-abusers)
+    - [OO Abusers](Refactoring#object-orientation-abusers)
     - [Dispensables](Refactoring#dispensables)
   - [How?](Refactoring#how-should-i-refactor-it)
     - [Composing methods](Refactoring#composing-methods-link)
