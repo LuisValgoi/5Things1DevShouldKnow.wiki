@@ -1,15 +1,13 @@
 # Welcome
-Welcome to the `fivethingsyoushouldknow` repo's wiki.
+Welcome to the `5Things1DevShouldKnow` repo's wiki.
 
 Here, you will be able to find the most frequently commented topics between juniors developers.
 
-# Motivation
+# Motivation & Objective
 
-To increase the knowledge of juniors developers so they can find themselves in a better position compared to seniors developers.
+The main motivation for this is to increase the knowledge of juniors developers so they can find themselves in a better position compared to seniors developers.
 
-# Objective
-
-To contain 5 necessary things which a future developer has to know before applying for a Developer-Job-Interview.
+And the objective behind this is to spread its knowledge for a future developer get to know before applying for a Developer-Job-Interview.
 
 # Summary
 All the knowledge contained in here, is disposed on these main topics: 
