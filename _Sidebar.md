@@ -10,7 +10,7 @@
   - General
   - Graphic
   - Security
-  - Internationalization (I18n) & Localization (L10n)
+  - I18n & L10n
 ---
 ### [Design & Development Principles]()
   - DRY
