@@ -13,8 +13,8 @@ To contain 5 necessary things which a future developer has to know before applyi
 
 # Summary
 All the knowledge contained in here, is disposed on these main topics: 
--. [Data Structure](Data-Structure)
--. [Development Concepts](Development-Concepts)
--. [Design & Development Principles]()
--. [Design & Architecture Patterns]()
--. [Refactoring]()
+- [Data Structure](Data-Structure)
+- [Development Concepts](Development-Concepts)
+- [Design & Development Principles]()
+- [Design & Architecture Patterns]()
+- [Refactoring]()
