@@ -1,7 +1,7 @@
 < [Home]()
 ---
 ### [Data Structure]()
-  - Abstract Data Types
+  - [Abstract Data Types](Data-Structure#what-is-abstract-data-types)
   - General Concepts
   - Data Structure Examples
 ---
