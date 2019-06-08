@@ -5,7 +5,7 @@
   - [General Concepts](Data-Structure#what-is-data-structures)
   - [Data Structure Examples](Data-Structure#data-structure-examples)
 ---
-### [Development Concepts]()
+### [Development Concepts](Development-Concepts)
   - [OOP](Development-Concepts#object-oriented-programming)
   - [General](Development-Concepts#general)
   - [Graphic](Development-Concepts#graphic)
