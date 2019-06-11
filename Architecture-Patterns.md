@@ -37,7 +37,7 @@ These design patterns provide a way to create objects while hiding the creation 
 
 # GoF Patterns - Structural
 These design patterns concern class and object composition.
-  * [Adapter](aArchitecture-Patterns#dapter-pattern-structural)
+  * [Adapter](Architecture-Patterns#adapter-pattern-structural)
   * [Bridge](Architecture-Patterns#bridge-pattern-structural)
   * [Composite](Architecture-Patterns#composite-pattern-structural)
   * [Decorator](Architecture-Patterns#decorator-pattern-structural)
@@ -48,7 +48,7 @@ These design patterns concern class and object composition.
 # GoF Patterns - Behavioral
 These design patterns are specifically concerned with communication between objects.
   * [Chain of Responsibility](Architecture-Patterns#chain-of-responsibility-behavior)
-  * [Command](cArchitecture-Patterns#ommand-behavior)
+  * [Command](Architecture-Patterns#command-behavior)
   * [Interpreter](Architecture-Patterns#interpreter-pattern-behavior)
   * [Iterator](Architecture-Patterns#iterator-pattern-behavior)
   * [Mediator](Architecture-Patterns#mediator-pattern-behavior)
