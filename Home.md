@@ -4,7 +4,8 @@ Welcome to the `5Things1DevShouldKnow` repo's wiki.
 Here, you will be able to find the most frequently commented topics between juniors developers.
 
 # FAQs
-[Do you want to know more about](Data-Structure) _Abstract Data Types_, _Arrays_, _Linked Lists_, _Stacks_, _Queues_, _Trees_, _Hashs _etc?
+Do you want to know more about:
+- [_Abstract Data Types_, _Arrays_, _Linked Lists_, _Stacks_, _Queues_, _Trees_, _Hashs...](Data-Structure)
 
 # Summary
 All the knowledge contained in here, is disposed on these main topics: 
