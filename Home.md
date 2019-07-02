@@ -5,9 +5,12 @@ Here, you will be able to find the most frequently commented topics between juni
 
 # FAQs
 Do you want to know more about:
-- [Abstract Data Types, Arrays, Linked Lists, Stacks, Queues, Trees, Hashs?](Data-Structure)
-- [OOP, Abstract Classes, Interfaces, Encapsulation, Inheritance, Polymorphism?](Development-Concepts)
-
+- [Abstract Data Types, Arrays, Linked Lists, Stacks, Queues, Trees, Hashs... ?](Data-Structure)
+- [OOP, Abstract Classes, Interfaces, Encapsulation, Inheritance, Polymorphism... ?](Development-Concepts)
+- [WebService, REST, SOAP, WebSocket, JDBC, JPA, ORM... ?](Development-Concepts#general)
+- [SVG Attributes & Elements](Development-Concepts#graphic)
+- [Security in a general mode ?](Development-Concepts#security)
+- [Internationalization & Localization](Development-Concepts#internationalization-i18n--localization-l10n)
 
 # Summary
 All the knowledge contained in here, is disposed on these main topics: 
