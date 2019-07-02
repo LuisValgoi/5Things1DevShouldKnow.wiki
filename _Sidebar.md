@@ -4,7 +4,7 @@
   - [General Concepts](Data-Structure#what-is-abstract-data-types)
   - [Data Structure Examples](Data-Structure#data-structure-examples)
 ---
-### 🍳 [Development Concepts](Development-Concepts)
+### 🍳 [Dev Concepts](Development-Concepts)
   - [OOP](Development-Concepts#object-oriented-programming)
   - [General](Development-Concepts#general)
   - [Graphic](Development-Concepts#graphic)
