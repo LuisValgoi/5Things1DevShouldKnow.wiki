@@ -1,1 +1,1 @@
-Five Things You Should Know Before Applying for a Developer-Job-Interview
+Five Things A Developer Should Know
