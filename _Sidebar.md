@@ -3,14 +3,14 @@
 ### 🖧 [Data Structure](Data-Structure)
   - [General Concepts](Data-Structure#what-is-abstract-data-types)
   - [Data Structure Examples](Data-Structure#data-structure-examples)
----
+
 ### 🍳 [Dev. Concepts](Development-Concepts)
   - [OOP](Development-Concepts#object-oriented-programming)
   - [General](Development-Concepts#general)
   - [Graphic](Development-Concepts#graphic)
   - [Security](Development-Concepts#security)
   - [I18n & L10n](Development-Concepts#internationalization-i18n--localization-l10n)
----
+
 ### 📚 [Dev. Principles](Development-Principles)
   - [DRY](Development-Principles#dry-dont-repeat-yourself)
   - [KISS](Development-Principles#kiss-keep-it-simple-stupid)
@@ -18,14 +18,14 @@
   - [GRASP](Development-Principles#grasp)
   - [S.O.L.I.D](Development-Principles#solid)
   - [Clean Code](Development-Principles#clean-code)
----
+
 ### 📐 [Architecture Patterns](Architecture-Patterns)
   - [What is](Architecture-Patterns#what-is-a-design-pattern)
   - [Dependency Injection](Architecture-Patterns#dependency)
   - [GoF Patterns Creational](Architecture-Patterns#gof-patterns---creational)
   - [GoF Patterns Structural](Architecture-Patterns#gof-patterns---structural)
   - [GoF Patterns Behavior](Architecture-Patterns#gof-patterns---behavioral)
----
+
 ### 🔨 [Refactoring](Refactoring)
   - [What?](Refactoring#what-should-i-refactor-it)
     - [Bloaters](Refactoring#bloaters)
