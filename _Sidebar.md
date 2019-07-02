@@ -1,8 +1,7 @@
 < [Home](https://github.com/LuisValgoi/5Things1DevShouldKnow/wiki)
 ---
 ### [Data Structure](Data-Structure)
-  - [Abstract Data Types](Data-Structure#what-is-abstract-data-types)
-  - [General Concepts](Data-Structure#what-is-data-structures)
+  - [General Concepts](Data-Structure#what-is-abstract-data-types)
   - [Data Structure Examples](Data-Structure#data-structure-examples)
 ---
 ### [Development Concepts](Development-Concepts)
