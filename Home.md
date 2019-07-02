@@ -5,8 +5,8 @@ Here, you will be able to find the most frequently commented topics between juni
 
 # FAQs
 Do you want to know more about:
-- [_Abstract Data Types, Arrays, Linked Lists, Stacks, Queues, Trees, Hashs?_](Data-Structure)
-- [Object-Oriented-Programming, Abstract Classes, Interfaces, Encapsulation, Inheritance, Polymorphism?_](Development-Concepts)
+- [_Abstract Data Types, Arrays, Linked Lists, Stacks, Queues, Trees, Hashs_?](Data-Structure)
+- [OOP, Abstract Classes, Interfaces, Encapsulation, Inheritance, Polymorphism_?](Development-Concepts)
 
 
 # Summary
