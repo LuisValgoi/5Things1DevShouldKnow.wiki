@@ -4,14 +4,14 @@
   - [General Concepts](Data-Structure#what-is-abstract-data-types)
   - [Data Structure Examples](Data-Structure#data-structure-examples)
 ---
-### 🍳 [Dev Concepts](Development-Concepts)
+### 🍳 [Dev. Concepts](Development-Concepts)
   - [OOP](Development-Concepts#object-oriented-programming)
   - [General](Development-Concepts#general)
   - [Graphic](Development-Concepts#graphic)
   - [Security](Development-Concepts#security)
   - [I18n & L10n](Development-Concepts#internationalization-i18n--localization-l10n)
 ---
-### 📚 [Development Principles](Development-Principles)
+### 📚 [Dev. Principles](Development-Principles)
   - [DRY](Development-Principles#dry-dont-repeat-yourself)
   - [KISS](Development-Principles#kiss-keep-it-simple-stupid)
   - [YAGNI](Development-Principles#yagni-you-arent-gonna-need-it)
