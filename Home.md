@@ -6,7 +6,7 @@ Here, you will be able to find the most frequently commented topics between juni
 # FAQs
 Do you want to know more about:
 - [Data Types like Arrays, Linked Lists, Stacks, Queues, Trees, Hashs... ?](Data-Structure)
-- [OOP, Abstract Classes, Interfaces, Encapsulation, Inheritance, Polymorphism... ?](Development-Concepts)
+- [OOP like Abstract Classes, Interfaces, Encapsulation, Inheritance, Polymorphism... ?](Development-Concepts)
 - [Development Concepts like WebService, REST, SOAP, WebSocket, JDBC, JPA, ORM, i18n, l10n... ?](Development-Concepts#general)
 - [Development Principles like DRY, KISS, YAGNI, SOLID, GRASP and Clean Code ?](Development-Principles)
 - [Architecture Patterns like Dependency Injection, Containers, Gang Of Four ?](Architecture-Patterns)
