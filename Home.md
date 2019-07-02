@@ -5,8 +5,8 @@ Here, you will be able to find the most frequently commented topics between juni
 
 # FAQs
 Do you want to know more about:
-- [_Abstract Data Types_, _Arrays_, _Linked Lists_, _Stacks_, _Queues_, _Trees_, _Hashs..._](Data-Structure)
-
+- [_Abstract Data Types, Arrays, Linked Lists, Stacks, Queues, Trees, Hashs..._](Data-Structure)
+- _Abstract Classes, Interfaces, Couplin, Encapsulation, Inheritance, Composition, Polymorphism_(Development-Concepts)
 # Summary
 All the knowledge contained in here, is disposed on these main topics: 
 - [Data Structure](Data-Structure)
